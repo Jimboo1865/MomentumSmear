@@ -231,9 +231,8 @@ int main() {
     std::cout << "Muon (13):   "<< counts[13] << std::endl;
     std::cout << "Proton (2212):   "<< counts[2212] << std::endl;
     std::cout << "Duteron (1000010020):   "<< counts[1000010020] << std::endl;
-    return 0;
 
-    const double target_p_min = 1.10;
+    const double target_p_min = 0.10;
     const double target_p_max = 0.50;
 
     std::cout << "\nGenerating 2D Matrix Plot for Range ["
@@ -314,4 +313,5 @@ int main() {
     delete c_matrix;
     delete h_matrix;
 
+    return 0;
 }
